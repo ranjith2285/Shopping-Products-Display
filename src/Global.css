@@ -1,0 +1,17 @@
+@import "tailwindcss";
+/* .html{
+    background-color: aquamarine;
+    width: 100vw;
+    display: flex;
+    height: 60px;
+    border-bottom: 2px solid;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+
+}*/
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+} 
